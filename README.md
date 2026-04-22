@@ -1,0 +1,1 @@
+The Student Grading System is a [console-based / web-based] application designed to streamline the academic record-keeping process for instructors and administrators. It provides a secure, efficient way to store, manage, and calculate student grades for quizzes, activities, and exams.
